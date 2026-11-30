@@ -9,3 +9,16 @@ Open-source, zero-cost, multi-tenant Cricket Tournament Management, Live Virtual
 - **Fixtures & Event-Sourced Ball-by-Ball Scorer**: Berger round-robin/group fixture generator, Toss & Playing XI setup, Scoped Scorer PIN, pure deterministic ball reducer (Wides, No-Balls + Free Hit carryover, Byes, Leg-Byes, Overthrows, all dismissals, unlimited Undo), IndexedDB offline queue, Daylight high-contrast mode, keyboard shortcuts, and SVG Manhattan & Worm charts.
 - **Player, Match & Career Analytics**: Orange Cap, Purple Cap, MVP formula rankings, Most Sixes, Best Economy, Highest Strike Rate, Fielding leaders, and deep Player Profile modals.
 - **OBS Studio Broadcast Suite**: Cloudflare Edge-cached `/api/v1/live/:matchId` JSON API + Transparent 1920x1080 OBS Browser Sources (`obs.html` Ticker, Pop-up Cards, Auction Strip) controlled remotely via the Broadcaster Director Bar.
+
+## How to Use
+
+Download as Zip and EXtract it.
+Run python ```local_server.py``` in cmd or powershell
+Open ```http://localhost:8080/``` in a browser
+
+You can also use (not tested yet) -
+npm install
+npm run dev
+npm test
+
+All APIs will be visible on the App itself.
