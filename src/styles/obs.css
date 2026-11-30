@@ -1,0 +1,61 @@
+html, body {
+  margin: 0; padding: 0; width: 1920px; height: 1080px; overflow: hidden;
+  background: transparent !important;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; color: #F8FAFC;
+}
+.obs-canvas { position: relative; width: 1920px; height: 1080px; transform-origin: top left; }
+.obs-safe { position: absolute; inset: var(--obs-margin, 36px); display: flex; flex-direction: column; justify-content: flex-end; pointer-events: none; }
+
+.obs-ticker {
+  width: 100%; border-radius: 26px; background: rgba(12, 17, 26, 0.94);
+  border: 2px solid rgba(255, 255, 255, 0.14); box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+  overflow: hidden; display: grid; grid-template-columns: 360px 1fr 390px;
+  transition: transform 380ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 300ms ease;
+}
+.obs-ticker.hidden { transform: translateY(180px); opacity: 0; }
+.obs-team-block { background: linear-gradient(135deg, var(--obs-accent, #0B57D0), #091E42); padding: 18px 24px; display: flex; flex-direction: column; justify-content: center; }
+.obs-team-code { font-size: 20px; font-weight: 800; letter-spacing: 0.08em; opacity: 0.9; }
+.obs-score-main { font-size: 52px; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.obs-overs-pill { display: inline-block; margin-left: 10px; font-size: 24px; font-weight: 700; opacity: 0.92; }
+
+.obs-mid-block { padding: 16px 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
+.obs-batters-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.obs-batter-line { display: flex; align-items: baseline; justify-content: space-between; font-size: 24px; font-weight: 700; padding: 6px 14px; border-radius: 14px; background: rgba(255, 255, 255, 0.06); }
+.obs-batter-line.striker { background: rgba(255, 255, 255, 0.14); border-left: 5px solid #38BDF8; }
+.obs-equation-bar { font-size: 20px; font-weight: 700; color: #CBD5E1; display: flex; justify-content: space-between; align-items: center; }
+
+.obs-bowler-block { background: rgba(255, 255, 255, 0.05); border-left: 1px solid rgba(255, 255, 255, 0.1); padding: 16px 22px; display: flex; flex-direction: column; justify-content: space-between; }
+.obs-balls-row { display: flex; gap: 8px; margin-top: 8px; }
+.obs-ball { width: 38px; height: 38px; border-radius: 999px; display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 16px; background: rgba(255, 255, 255, 0.16); }
+.obs-ball.four { background: #0EA5E9; }
+.obs-ball.six { background: #A855F7; }
+.obs-ball.wicket { background: #EF4444; }
+.obs-ball.extra { background: #F59E0B; color: #0F172A; }
+
+.obs-stinger {
+  position: absolute; left: 36px; right: 36px; bottom: 36px; height: 156px; border-radius: 26px;
+  display: flex; align-items: center; justify-content: center; font-size: 62px; font-weight: 900;
+  letter-spacing: 0.1em; text-transform: uppercase; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  animation: stingerPop 420ms cubic-bezier(0.34, 1.56, 0.64, 1); z-index: 50;
+}
+.obs-stinger.FOUR { background: linear-gradient(90deg, #0284C7, #38BDF8, #0284C7); }
+.obs-stinger.SIX { background: linear-gradient(90deg, #7E22CE, #C084FC, #7E22CE); }
+.obs-stinger.WICKET { background: linear-gradient(90deg, #B91C1C, #EF4444, #B91C1C); }
+.obs-stinger.SOLD { background: linear-gradient(90deg, #15803D, #22C55E, #15803D); }
+@keyframes stingerPop { 0% { opacity: 0; transform: scale(0.75) translateY(40px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
+
+.obs-card-overlay {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 1280px;
+  background: rgba(12, 17, 26, 0.95); border: 2px solid rgba(255, 255, 255, 0.16);
+  border-radius: 32px; padding: 36px; box-shadow: 0 28px 80px rgba(0, 0, 0, 0.7);
+  animation: stingerPop 380ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.obs-card-table { width: 100%; border-collapse: collapse; font-size: 24px; margin-top: 20px; }
+.obs-card-table th { text-align: left; padding: 12px 16px; color: #94A3B8; border-bottom: 2px solid rgba(255, 255, 255, 0.15); }
+.obs-card-table td { padding: 12px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); font-variant-numeric: tabular-nums; }
+
+.obs-auction-strip {
+  width: 100%; border-radius: 28px; background: rgba(12, 17, 26, 0.95);
+  border: 2px solid rgba(255, 255, 255, 0.16); padding: 20px 30px;
+  display: flex; align-items: center; justify-content: space-between; gap: 28px;
+}

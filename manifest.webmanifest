@@ -1,0 +1,16 @@
+{
+  "name": "CricPulse OS \u2014 Cricket Tournament & Live Auction",
+  "short_name": "CricPulse",
+  "description": "Open-source Material 3 Expressive cricket tournament hub, virtual auction, offline-first scorer, and OBS broadcast API.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F1419",
+  "theme_color": "#0B57D0",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='48' fill='%230B57D0'/%3E%3Ccircle cx='96' cy='96' r='54' fill='%23D3E3FD'/%3E%3Cpath d='M62 62 C90 90, 102 102, 130 130' stroke='%230B57D0' stroke-width='10' stroke-dasharray='12 8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

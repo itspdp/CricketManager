@@ -1,0 +1,48 @@
+openapi: 3.1.0
+info:
+  title: CricPulse OS — Live Score & Auction API
+  version: 1.0.0
+  description: Edge-cached read-only JSON API for OBS Studio Browser Sources, vMix, Prism Live, and community scoreboards.
+  license:
+    name: MIT
+servers:
+  - url: https://your-site.pages.dev
+paths:
+  /api/health:
+    get:
+      summary: Health check and free-tier keep-alive endpoint
+      responses:
+        '200': { description: OK }
+  /api/v1/live/{matchId}:
+    get:
+      summary: Edge-cached live match snapshot and OBS overlay state
+      parameters:
+        - { name: matchId, in: path, required: true, schema: { type: string } }
+        - { name: token, in: query, required: true, schema: { type: string } }
+      responses:
+        '200': { description: Live snapshot JSON }
+        '401': { description: Invalid token }
+  /api/v1/tournament/{slug}/standings:
+    get:
+      summary: Tournament teams and completed results
+      parameters:
+        - { name: slug, in: path, required: true, schema: { type: string } }
+        - { name: token, in: query, required: true, schema: { type: string } }
+      responses:
+        '200': { description: Standings payload }
+  /api/v1/tournament/{slug}/leaderboards:
+    get:
+      summary: Orange Cap, Purple Cap, and MVP leaderboards
+      parameters:
+        - { name: slug, in: path, required: true, schema: { type: string } }
+        - { name: token, in: query, required: true, schema: { type: string } }
+      responses:
+        '200': { description: Leaderboards payload }
+  /api/v1/auction/{slug}/live:
+    get:
+      summary: Live virtual auction state and franchise purse table
+      parameters:
+        - { name: slug, in: path, required: true, schema: { type: string } }
+        - { name: token, in: query, required: true, schema: { type: string } }
+      responses:
+        '200': { description: Live auction payload }

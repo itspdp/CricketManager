@@ -1,0 +1,82 @@
+:root {
+  --font-display: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-xl: 28px;
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --radius-xs: 8px;
+  --radius-pill: 9999px;
+
+  --spring-bouncy: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --spring-snappy: cubic-bezier(0.2, 0.9, 0.25, 1.15);
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  --sport-four: #0EA5E9;
+  --sport-six: #A855F7;
+  --sport-wicket: #EF4444;
+  --sport-extra: #F59E0B;
+  --sport-live: #22C55E;
+  --sport-gold: #FBBF24;
+
+  --md-primary: #A8C7FA;
+  --md-on-primary: #062E6F;
+  --md-primary-container: #0842A0;
+  --md-on-primary-container: #D3E3FD;
+  --md-secondary: #C2E7FF;
+  --md-on-secondary: #003355;
+  --md-secondary-container: #004A77;
+  --md-on-secondary-container: #C2E7FF;
+  --md-tertiary: #6DD58C;
+  --md-on-tertiary: #0A3818;
+  --md-tertiary-container: #0F5223;
+  --md-on-tertiary-container: #C4EED0;
+  --md-error: #FFB4AB;
+  --md-on-error: #690005;
+  --md-error-container: #93000A;
+  --md-on-error-container: #FFDAD6;
+  --md-surface: #0F1419;
+  --md-on-surface: #E6EAF0;
+  --md-on-surface-variant: #B3BCC8;
+  --md-surface-container-lowest: #0A0E12;
+  --md-surface-container-low: #151B22;
+  --md-surface-container: #1A222B;
+  --md-surface-container-high: #222C37;
+  --md-surface-container-highest: #2B3745;
+  --md-outline: #7C8794;
+  --md-outline-variant: #384452;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--md-surface);
+  color: var(--md-on-surface);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+}
+
+.tabular, .num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+button, input, select, textarea { font-family: inherit; color: inherit; }
+
+[data-theme="daylight"] .m3-card,
+[data-theme="daylight"] .run-btn,
+[data-theme="daylight"] .m3-btn {
+  border-width: 2px !important;
+  border-color: var(--md-outline) !important;
+}

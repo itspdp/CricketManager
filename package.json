@@ -1,0 +1,16 @@
+{
+  "name": "cricpulse-os",
+  "version": "1.0.0",
+  "description": "Open-source, zero-cost, multi-tenant Cricket Tournament Management, Live Virtual Auction, Event-Sourced Ball-by-Ball Scorer, Stats & OBS Live Score API in Material 3 Expressive.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test": "node --test tests/cricket-engine.test.mjs"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

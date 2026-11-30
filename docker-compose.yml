@@ -1,0 +1,28 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: cricpulse-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: cricpulse
+      POSTGRES_USER: cricpulse
+      POSTGRES_PASSWORD: cricpulse_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./supabase/migrations/001_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./supabase/migrations/003_stat_views_and_rpc.sql:/docker-entrypoint-initdb.d/02_views.sql:ro
+      - ./supabase/seed.sql:/docker-entrypoint-initdb.d/03_seed.sql:ro
+
+  web:
+    image: nginx:alpine
+    container_name: cricpulse-web
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/usr/share/nginx/html:ro
+
+volumes:
+  pgdata:
