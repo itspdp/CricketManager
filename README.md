@@ -1,4 +1,4 @@
-# CricPulse OS
+# CricZync
 
 Open-source, zero-cost, multi-tenant Cricket Tournament Management, Live Virtual Auction, Event-Sourced Ball-by-Ball Scorer, Player/Match Statistics & OBS Live Score API — built in **Material 3 Expressive**.
 
